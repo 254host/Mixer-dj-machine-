@@ -1,0 +1,6 @@
+{
+  "name": "DeckForge AV",
+  "description": "Dual-deck audio and video DJ mixer console with real-time Web Audio DSP, beat-grid waveforms, tactile jog wheels, and live video compositing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

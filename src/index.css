@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0B0D10;
+    color: #F4F4F5;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom hardware fader styling */
+input[type="range"].dj-fader {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].dj-fader:focus {
+  outline: none;
+}
+
+input[type="range"].dj-fader-horizontal::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 3px;
+  background: #08090B;
+  border: 1px solid #262B35;
+}
+
+input[type="range"].dj-fader-horizontal::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 36px;
+  margin-top: -16px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #3F4654 0%, #1F242D 45%, #161920 50%, #2D3340 100%);
+  border: 1px solid #525B6E;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  position: relative;
+}
+
+/* Custom scrollbar for crate */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D1015;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272C36;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3A4252;
+}
